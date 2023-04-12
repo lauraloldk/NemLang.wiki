@@ -18,11 +18,8 @@ object: The target object (e.g., a button) that you want to attach the click eve
 do: The function or action to execute when the target object is clicked. If you want to execute multiple actions, use {} to wrap them.
 Example:
 
-`var myP = NemLang.AddP("Button not clicked yet.");`
-`var myButton = NemLang.AddButton("Click me!", false);`
-
 `NemLang.click(myButton, function() {`
-  `NemLang.ChangeObject(myP, NemLang.text("Button clicked!"));`
+`// Code Here`
 `});`
 
-In this example, a button and a paragraph are created. When the button is clicked, the text in the paragraph changes to "Button clicked!".
+
