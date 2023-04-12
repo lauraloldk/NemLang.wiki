@@ -5,15 +5,15 @@ NemLang.color(color, backgroundColor)
 The NemLang.color method is an Object Changer that sets or gets the text color and background color of an HTML element.
 
 Usage:
-// Create a new paragraph
-var myP = NemLang.AddP("Colored Text");
+`// Create a new paragraph`
+`var myP = NemLang.AddP("Colored Text");`
 
-// Set the text color and background color
-NemLang.ChangeObject(myP, NemLang.color("red", "yellow"));
+`// Set the text color and background color`
+`NemLang.ChangeObject(myP, NemLang.color("red", "yellow"));`
 
-// Get the current colors
-var currentColors = NemLang.ChangeObject(myP, NemLang.color());
-console.log(currentColors); // Output: { color: "red", backgroundColor: "yellow" }
+`// Get the current colors`
+`var currentColors = NemLang.ChangeObject(myP, NemLang.color());`
+`console.log(currentColors); // Output: { color: "red", backgroundColor: "yellow" }`
 
 
 Parameters
